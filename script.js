@@ -1,4 +1,4 @@
-// --- Variables globales ---
+
 let questions = [];
 let currentIndex = -1;
 let score = 0;
@@ -8,7 +8,7 @@ let remainingTime = 0;
 let timer = null;
 const STORAGE_KEY = "yoonu_quiz_best_score";
 
-// --- Sélection des éléments HTML ---
+
 const startBtn = document.getElementById("startBtn");
 const questionText = document.getElementById("questionText");
 const answersContainer = document.getElementById("answersContainer");
@@ -29,7 +29,7 @@ const timeButtons = document.querySelectorAll("button[data-time]");
 const noTimerBtn = document.getElementById("noTimerBtn");
 const autoNextCheckbox = document.getElementById("autoNext");
 
-// --- Fonctions utilitaires ---
+
 function decodeHtml(str){
   const txt = document.createElement("textarea");
   txt.innerHTML = str;
