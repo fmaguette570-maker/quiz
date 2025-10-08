@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Quiz Culture Générale -  Quiz</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div>
+        <h1>Quiz — Culture Générale</h1>
+        <div class="small">Questions issues de l'Open Trivia Database</div>
+      </div>
+
+      <div class="controls">
+        <label class="small">Catégorie
+          <select id="categorySelect">
+            <option value="">Toutes</option>
+            <option value="9">Général</option>
+            <option value="17">Science &amp; Nature</option>
+            <option value="18">Science: Computers</option>
+            <option value="23">Histoire</option>
+            <option value="21">Sports</option>
+            <option value="22">Géographie</option>
+            <option value="27">Animaux</option>
+          </select>
+        </label>
+
+        <label class="small">Difficulté
+          <select id="difficultySelect">
+            <option value="">Toutes</option>
+            <option value="easy">Facile</option>
+            <option value="medium">Moyen</option>
+            <option value="hard">Difficile</option>
+          </select>
+        </label>
+
+        <label class="small">Nombre
+          <select id="amountSelect">
+            <option value="5">5</option>
+            <option value="10" selected>10</option>
+            <option value="15">15</option>
+            <option value="20">20</option>
+          </select>
+        </label>
+
+        <button id="startBtn" class="primary">Démarrer</button>
+      </div>
+    </header>
+
+    <main>
+      <section class="card question-area" id="quizCard">
+        <div class="top">
+          <div>
+            <div class="small" id="qcount">Question 0/0</div>
+            <h2 id="questionText">Bienvenue ! Clique sur Démarrer pour lancer le quiz.</h2>
+            <div class="small" id="categoryLabel"></div>
+          </div>
+          <div class="timerBox">
+            <div class="timer" id="timer">--</div>
+            <div class="small">Temps restant</div>
+          </div>
+        </div>
+
+        <div class="answers" id="answersContainer"></div>
+
+        <div class="footer-actions">
+          <div class="small" id="feedback"></div>
+          <div>
+            <button id="skipBtn">Passer</button>
+            <button id="nextBtn" class="primary" disabled>Suivant</button>
+          </div>
+        </div>
+      </section>
+
+      <aside class="sidebar">
+        <div class="card">
+          <div class="small">Progression</div>
+          <div class="progress"><i id="progressBar"></i></div>
+          <div class="stats">
+            <div class="small" id="scoreLabel">Score: 0</div>
+            <div class="small" id="bestLabel">Meilleur: 0</div>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="small">Timer (sec)</div>
+          <div class="time-options">
+            <button data-time="10">10</button>
+            <button data-time="20">20</button>
+            <button data-time="30">30</button>
+            <button id="noTimerBtn">Sans timer</button>
+          </div>
+          <label class="small">
+            <input type="checkbox" id="autoNext"> Passage auto après le temps
+          </label>
+        </div>
+
+        <div class="card">
+          <div class="small">Résultat final</div>
+          <div id="finalResult" class="final">
+            <div class="small">Pas encore de résultat</div>
+          </div>
+        </div>
+      </aside>
+    </main>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
